@@ -1,0 +1,122 @@
+@font-face {
+  font-family: 'Digital7';
+  src: url('/fonts/Digital7-rg1mL.ttf') format('truetype');
+}
+
+body {
+    justify-items: center;
+    margin-top: 50px;
+    background-color: rgb(224, 224, 224);
+}
+
+#calculator-container {
+    background-color: rgb(87, 85, 85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 15px;
+    border-radius: 20px;
+    gap: 15px;
+    width: 100%;
+    height: 520px;
+    max-width: 360px;
+    min-width: 270px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.589);
+}
+
+#screen-display {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.279);
+    background-color: rgb(146, 185, 126);
+    width: 100%;
+    height: 90px;
+    color: rgb(60, 60, 60);
+    text-align: right;
+    align-content: center;
+    font-size: 67px;
+    font-family: 'Digital7', monospace;
+    box-sizing: border-box;
+    padding-right: 6px;
+    padding-left: 3px;
+    border-radius: 10px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+#calculator-buttons {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    color: white;
+    font-size: 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    gap: 8px;
+    justify-content: space-between;
+}
+
+.top-button {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.153);
+    background-color: gray;
+    cursor: pointer;
+    text-align: center;
+    align-content: center;
+    height: 100%;
+    padding: 8px;
+    flex: 1 1 0;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.button-row {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 11px;
+    flex: 1 0 auto;
+    box-sizing: border-box;
+}
+
+.bottom-button {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.153);
+    background-color: gray;
+    cursor: pointer;
+    text-align: center;
+    align-content: center;
+    height: 100%;
+    padding: 10px;
+    flex: 1 1 0;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+#divide, #multiply, #subtract, #add {
+    background-color: rgb(74, 194, 198);
+    font-weight: 600;
+}
+
+#equal {
+    background-color: rgb(209, 85, 91);
+    font-weight: 600;
+}
+
+.top-button:active, .bottom-button:active {
+    background-color: rgba(128, 128, 128, 0.5);
+}
+
+#divide:active, #multiply:active, #subtract:active, #add:active {
+    background-color: rgba(74, 194, 198, 0.671);
+}
+
+#equal:active {
+    background-color: rgba(209, 85, 91, 0.722);
+}
+
+#subtract, #multiply {
+    padding-bottom: 16px;
+}
+
+#clear-buttons, .button-row {
+    height: 0px;
+}
