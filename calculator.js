@@ -1,3 +1,6 @@
+// Prevent default double-click behavior (can trigger zoom on some iOS versions)
+document.addEventListener('dblclick', (e) => e.preventDefault(), { passive: false });
+
 function divide (firstNumber, secondNumber) {
     return firstNumber / secondNumber;
 }
